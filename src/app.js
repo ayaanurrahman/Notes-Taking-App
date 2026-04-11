@@ -16,7 +16,7 @@ app.use(express.static("./public"))
 app.use(cookieParser())
 
 // using cors to prevent cors error while connecting to the frontend 
-app.use(cors({ origin: 'http://localhost:5173', credentials: true, }))  
+// app.use(cors({ origin: 'http://localhost:5173', credentials: true, }))  
 
 
 // using /api/auth/routes : login | register 
